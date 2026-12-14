@@ -1,0 +1,28 @@
+{
+  "free": {
+    "version_code": 1017,
+    "version_name": "v10.17 FREE",
+    "title": "Update GiiNG Mod FREE Tersedia!",
+    "changelog": "- Audio HD v7.0 + Slider Volume In-Game\n- Auto-Deteksi semua perangkat Android 5-15+\n- Perbaikan stabilitas Auto-Quest & Headless",
+    "download_url": "https://website-kamu.com/download-free",
+    "force": false,
+    "notice_id": 1,
+    "notice_title": "Info GiiNG Mod",
+    "notice_msg": "Butuh fitur Chain Blink, Wipe Farm Map, & Semua Sistem Profit? Cek panduan versi PRO di web resmi kami.",
+    "notice_btn": "Lihat Web",
+    "notice_url": "https://website-kamu.com"
+  },
+  "pro": {
+    "version_code": 1017,
+    "version_name": "v10.17 PRO",
+    "title": "Update GiiNG Mod PRO Tersedia!",
+    "changelog": "- Keystore Permanen (bisa langsung timpa APK lama)\n- Proteksi Anti-MT Manager & License Key HWID\n- Audio HD v7.0 + Booster Ultra x6",
+    "download_url": "https://website-kamu.com/download-pro",
+    "force": false,
+    "notice_id": 0,
+    "notice_title": "",
+    "notice_msg": "",
+    "notice_btn": "",
+    "notice_url": ""
+  }
+}
