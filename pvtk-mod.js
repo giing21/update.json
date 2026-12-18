@@ -1,11 +1,12 @@
 (function(){
-  var PRIMARY_JSON = "https://cdn.jsdelivr.net/gh/giing21/update.json@main/update.json";
-  var FALLBACK_JSON = "https://raw.githubusercontent.com/giing21/update.json/main/update.json";
+  var PRIMARY_JSON = "https://raw.githubusercontent.com/giing21/update.json/main/update.json";
+  var FALLBACK_JSON = "https://cdn.jsdelivr.net/gh/giing21/update.json@main/update.json";
 
   var DEFAULT_DATA = {
     version_name: "v11.2 FREE",
     changelog: "- 100% GRATIS semua fitur dengan Free Redeem Code (aktif 3 hari)\n- Tersedia 2 Versi In-Game: Bahasa Indonesia & English (+ Clone .e2)\n- 3 Bahasa Menu Mod (INDO / ENG / VIET)\n- 15 Karyawan AI + SQLite BFS Lintas Map + Auto-Escape v2.1\n- 130 Audio HD + Iklan Shopee Non-Blocking ramah AFK",
     download_url: "https://giing.mobie.in/PVTK-MOD",
+    changelog_history: [{"ver": "v11.2 FREE", "tag": "Terbaru", "items": ["Admin Code Permanen bebas iklan terkunci HWID perangkat (SHA-256 + XOR)", "Masking password otomatis (👁/🙈) & tombol 1-klik salin ID Perangkat di dialog Redeem", "Sinkronisasi live halaman web giing.mobie.in/PVTK-MOD & audit forensik v13.4"]}, {"ver": "v11.0 FREE", "tag": "Dual-Lang", "items": ["Semua fitur resmi 100% GRATIS lewat Free Redeem Code online (update.json)", "Tersedia 2 versi in-game: Bahasa Indonesia (15.974 baris terkurasi) & English + Clone (.e2)", "3 bahasa menu mod (INDO / ENG / VIET), 130 Audio HD, & iklan Shopee non-blocking ramah AFK"]}, {"ver": "v10.20", "tag": "Master Fix", "items": ["Pelindung transisi map WorldStateGate & 1-Gate Heal anti boros potion", "Auto-Escape v2.1 di Game Thread (kabur instan dari Boss kuat tanpa mati)", "Normalisasi aksen Vietnam (G.foldVietnamese), anti nyasar Home City, & watchdog Receive Data"]}, {"ver": "v10.0 – v10.18", "tag": "15 AI + HD-2D", "items": ["15 Karyawan AI + SQLite Brain dengan rute BFS lintas map otomatis", "Mode visual OpenGL ES HD-2D / HD-2.5D anti-blur & AfkWatchdogModule 60 FPS", "Sistem proteksi integritas sertifikat anti-repack (ProIntegrityGuard)"]}, {"ver": "v8.0 – v9.0", "tag": "Headless", "items": ["Headless Battle Engine (0x30d6) & SoftSync untuk farming instan tanpa lag animasi", "QuestPopupHandler otomatis konfirmasi dialog, terima, dan setor misi", "Otomatisasi kompilasi & audit smali langsung lewat GitHub Actions"]}, {"ver": "v7.0 – v7.5 Clean", "tag": "Arsitektur DEX", "items": ["Pemisahan total modul mod ke classes2.dex bersih & UI melayang GiiNG Mod", "Nearest Auto-Farm, RNG Seed Finder, Auto-Sell, Auto-Claim, Pet Auto-Heal, & Auto-Repair", "Quick Mission Auto-Path, Background AFK, & 6 tingkat Speed Booster 60 FPS"]}, {"ver": "v6.0", "tag": "Bundel", "items": ["Penggabungan seluruh modul stabil ke dalam 1 APK terpadu anti force close", "Auto-target musuh otomatis, optimasi PvE aman, & penghematan skill"]}, {"ver": "v1.0 – v5.0", "tag": "Fondasi", "items": ["Rilis awal PVTK GiiNG Mod dengan menu melayang (Floating Menu) toggleable", "Implementasi awal Auto-Farm stasioner, Auto-Heal dasar, & penyesuaian PvE aman"]}],
     downloads: {
       id_apk: "https://github.com/giing21/update.json/releases/latest/download/PVTK_Mod_ID_Universal.apk",
       en_apk: "https://github.com/giing21/update.json/releases/latest/download/PVTK_Mod_EN_Universal.apk",
@@ -81,7 +82,9 @@
         "Semua fitur (15 AI, Headless, Auto-Escape, Profit, Booster) langsung aktif!"
       ],
       afkTip: "⚙️ <strong>Tips AFK Stabil:</strong> Buka Tab <strong>Set</strong> di menu MOD → ketuk <strong>Izin Baterai</strong> → pilih <strong>Tidak Dibatasi (Unrestricted)</strong> agar bot tetap berjalan di latar belakang.",
-      chgHeading: "🆕 Pembaruan Terbaru",
+      chgHeading: "📜 Riwayat Update (v1.0 – v11.2)",
+      verShowAll: "Lihat Semua Versi (v1.0 – v11.2)",
+      verHideOld: "Sembunyikan Versi Lama",
       copied: "✅ Kode berhasil disalin: ",
       liveOk: "● Sinkron Live",
       liveCache: "● Mode Siaga"
@@ -113,7 +116,9 @@
         "All features (15 AI, Headless, Auto-Escape, Profit, Booster) unlock immediately!"
       ],
       afkTip: "⚙️ <strong>AFK Tip:</strong> Open the <strong>Set</strong> tab in MOD → tap <strong>Battery Opt</strong> → choose <strong>Unrestricted</strong> so Android never kills background farming.",
-      chgHeading: "🆕 Latest Changelog",
+      chgHeading: "📜 Update History (v1.0 – v11.2)",
+      verShowAll: "Show All Versions (v1.0 – v11.2)",
+      verHideOld: "Hide Older Versions",
       copied: "✅ Code copied: ",
       liveOk: "● Live Synced",
       liveCache: "● Fallback Mode"
@@ -145,7 +150,9 @@
         "Toàn bộ tính năng (15 AI, Headless, Chạy Trốn Boss, Lợi Ích) sẽ mở ngay lập tức!"
       ],
       afkTip: "⚙️ <strong>Mẹo Treo Máy Ổn Định:</strong> Vào tab <strong>Cài Đặt</strong> trong MOD → nhấn <strong>Cài Đặt Pin</strong> → chọn <strong>Không Hạn Chế</strong> để chạy nền mượt mà.",
-      chgHeading: "🆕 Cập Nhật Mới Nhất",
+      chgHeading: "📜 Lịch Sử Cập Nhật (v1.0 – v11.2)",
+      verShowAll: "Xem Tất Cả Phiên Bản (v1.0 – v11.2)",
+      verHideOld: "Ẩn Phiên Bản Cũ",
       copied: "✅ Đã sao chép mã: ",
       liveOk: "● Trực Tuyến",
       liveCache: "● Dự Phòng"
@@ -273,6 +280,69 @@
     render();
   };
 
+  var showAllHistory = false;
+
+  function renderHistory(d, L){
+    var box = $("chgBox");
+    if(!box) return;
+    var hist = (Array.isArray(d.changelog_history) && d.changelog_history.length)
+      ? d.changelog_history
+      : DEFAULT_DATA.changelog_history;
+    box.className = "ver-list";
+    box.innerHTML = "";
+    var limit = showAllHistory ? hist.length : Math.min(3, hist.length);
+    for(var i = 0; i < limit; i++){
+      var h = hist[i];
+      var item = document.createElement("div");
+      item.className = "ver-item" + (i === 0 ? " latest open" : "");
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "ver-head";
+      btn.onclick = (function(elItem){
+        return function(){ elItem.classList.toggle("open"); };
+      })(item);
+      var left = document.createElement("span");
+      left.className = "ver-left";
+      var vName = document.createElement("span");
+      vName.textContent = h.ver || "";
+      left.appendChild(vName);
+      if(h.tag){
+        var bdg = document.createElement("span");
+        bdg.className = "ver-badge";
+        bdg.textContent = h.tag;
+        left.appendChild(bdg);
+      }
+      var arr = document.createElement("span");
+      arr.className = "ver-arrow";
+      arr.textContent = "▼";
+      btn.appendChild(left);
+      btn.appendChild(arr);
+      item.appendChild(btn);
+
+      var ul = document.createElement("ul");
+      ul.className = "ver-body";
+      var lines = Array.isArray(h.items) ? h.items : [];
+      for(var k = 0; k < lines.length; k++){
+        var li = document.createElement("li");
+        li.textContent = lines[k];
+        ul.appendChild(li);
+      }
+      item.appendChild(ul);
+      box.appendChild(item);
+    }
+    if(hist.length > 3){
+      var moreBtn = document.createElement("button");
+      moreBtn.type = "button";
+      moreBtn.className = "btn btn-dark ver-more";
+      moreBtn.textContent = showAllHistory ? L.verHideOld : L.verShowAll;
+      moreBtn.onclick = function(){
+        showAllHistory = !showAllHistory;
+        renderHistory(curData || DEFAULT_DATA, I18N[curLang]);
+      };
+      box.appendChild(moreBtn);
+    }
+  }
+
   function render(){
     var L = I18N[curLang];
     var d = curData || DEFAULT_DATA;
@@ -369,7 +439,7 @@
     $("afkTip").innerHTML = L.afkTip;
 
     $("chgHeading").textContent = L.chgHeading;
-    $("chgBox").textContent = d.changelog || DEFAULT_DATA.changelog;
+    renderHistory(d, L);
   }
 
   function loadJson(url, onOk, onErr){
