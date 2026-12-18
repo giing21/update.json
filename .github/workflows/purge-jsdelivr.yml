@@ -1,0 +1,78 @@
+name: Auto Purge jsDelivr Cache
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'update.json'
+      - 'pvtk-mod.css'
+      - 'pvtk-mod.js'
+      - '.github/workflows/purge-jsdelivr.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: purge-jsdelivr-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  purge-cache:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validasi format JSON (update.json)
+        run: |
+          if [ -f "update.json" ]; then
+            python3 -m json.tool update.json >/dev/null
+            echo "[OK] update.json valid."
+          else
+            echo "::warning::File update.json belum ditemukan di root repo."
+          fi
+
+      - name: Purge cache jsDelivr (update.json, pvtk-mod.css, pvtk-mod.js)
+        run: |
+          # Beri jeda singkat agar commit terbaru tersinkronisasi sebelum jsDelivr menarik ulang
+          sleep 5
+
+          FILES=("update.json" "pvtk-mod.css" "pvtk-mod.js")
+          FAILED=0
+
+          {
+            echo "## Laporan Auto Purge jsDelivr"
+            echo ""
+            echo "| File | Status | Respon jsDelivr |"
+            echo "| :--- | :---: | :--- |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          for FILE in "${FILES[@]}"; do
+            if [ ! -f "$FILE" ]; then
+              echo "[SKIP] $FILE tidak ada di repo."
+              echo "| \`$FILE\` | SKIP | File belum ada di repo |" >> "$GITHUB_STEP_SUMMARY"
+              continue
+            fi
+
+            URL="https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/${FILE}"
+            echo "Purging: $URL"
+            RESP=$(curl -fsS --max-time 20 --retry 3 --retry-delay 3 "$URL" 2>&1) && RC=0 || RC=$?
+            CLEAN_RESP=$(echo "$RESP" | tr '\r\n' ' ' | cut -c1-160)
+
+            if [ "$RC" -eq 0 ]; then
+              echo "[OK] $FILE -> $CLEAN_RESP"
+              echo "| \`$FILE\` | OK | \`$CLEAN_RESP\` |" >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "::warning::Gagal purge $FILE (exit $RC): $CLEAN_RESP"
+              echo "| \`$FILE\` | GAGAL | \`$CLEAN_RESP\` |" >> "$GITHUB_STEP_SUMMARY"
+              FAILED=$((FAILED + 1))
+            fi
+          done
+
+          if [ "$FAILED" -gt 0 ]; then
+            echo "[ERROR] $FAILED file gagal di-purge."
+            exit 1
+          fi
+          echo "[DONE] Semua cache jsDelivr berhasil dibersihkan."
+          
