@@ -1,8 +1,8 @@
 {
-  "version_code": 1120,
-  "version_name": "v11.2 FREE",
-  "title": "GiiNG Mod v11.2 (EN & Bahasa Indonesia)!",
-  "changelog": "- 100% GRATIS semua fitur dengan Free Redeem Code (aktif 3 hari)\n- Tersedia 2 Versi In-Game: Bahasa Indonesia & English (+ Clone .e2)\n- 3 Bahasa Menu Mod (INDO / ENG / VIET)\n- 15 Karyawan AI + SQLite BFS Lintas Map + Auto-Escape v2.1\n- 130 Audio HD + Iklan Shopee Non-Blocking ramah AFK",
+  "version_code": 1140,
+  "version_name": "v11.4 FREE",
+  "title": "GiiNG Mod v11.4 (Anti-Cracker + Paket 3 / 7 / 14 Hari)!",
+  "changelog": "- Redeem Code 3 Hari, 7 Hari & 14 Hari di web (wajib lihat & klik iklan)\n- Kode Spesial 7 Hari (semua HWID, 1x pakai, iklan tetap tampil)\n- Mode Admin Permanen tanpa popup iklan (terkunci HWID)\n- Anti-Cracker v2.0: Supabase Server-Side Token, Anti-Hook, Anti-Rollback Jam\n- 2 Versi In-Game (ID & EN + Clone .e2) + 15 AI + 130 Audio HD",
   "download_url": "https://giing.mobie.in/PVTK-MOD",
   "force": false,
   "downloads": {
@@ -11,23 +11,21 @@
     "clone_apk": "https://github.com/giing21/update.json/releases/latest/download/PVTK_Mod_ID_Clone.apk"
   },
   "notice": {
-    "notice_id": 2,
-    "notice_title": "GiiNG Mod v11.2 Tersedia!",
-    "notice_msg": "Semua fitur 100% GRATIS dengan Free Redeem Code aktif 3 hari! Ambil kode terbaru di giing.mobie.in/PVTK-MOD dan setel izin baterai HP ke Unrestricted agar AFK tetap stabil.",
+    "notice_id": 4,
+    "notice_title": "GiiNG Mod v11.4 Anti-Cracker Tersedia!",
+    "notice_msg": "Kini tersedia pilihan Free Redeem Code 3 Hari, 7 Hari, dan 14 Hari di giing.mobie.in/PVTK-MOD! Ketuk '1. Buka Link' dari dalam game, lihat & klik iklan sponsor, lalu salin kode unik HP Anda.",
     "notice_btn": "Buka Halaman Kode",
     "notice_url": "https://giing.mobie.in/PVTK-MOD"
   },
   "redeem": {
     "require_code": true,
-    "codes": [
-      "GIING-V11-3HARI",
-      "PVTK-FREE-2026"
-    ],
+    "hwid_token_mode": true,
+    "codes": [],
     "duration_hours": 72,
     "get_code_url": "https://giing.mobie.in/PVTK-MOD",
-    "info_id": "100% GRATIS untuk semua pemain! Ketuk 'Ambil Kode' ke giing.mobie.in/PVTK-MOD untuk menyalin kode aktif 3 hari (72 jam).",
-    "info_en": "100% FREE for all players! Tap 'Get Code' to visit giing.mobie.in/PVTK-MOD and copy the active 3-day (72h) code.",
-    "info_vi": "MIỄN PHÍ 100% cho mọi người! Nhấn 'Lấy Mã' tới giing.mobie.in/PVTK-MOD để sao chép mã 3 ngày (72 giờ) mới nhất."
+    "info_id": "100% GRATIS! Ketuk '1. Buka Link' → pilih paket 3 / 7 / 14 Hari di giing.mobie.in/PVTK-MOD → lihat & klik iklan untuk mengambil kode unik HP ini.",
+    "info_en": "100% FREE! Tap '1. Open Link' → pick 3 / 7 / 14 Days on giing.mobie.in/PVTK-MOD → view & click ad to generate your unique device code.",
+    "info_vi": "MIỄN PHÍ 100%! Nhấn '1. Mở Link' → chọn gói 3 / 7 / 14 Ngày tại giing.mobie.in/PVTK-MOD → xem & nhấp QC để nhận mã riêng cho máy này."
   },
   "ads": {
     "enabled": true,
@@ -70,8 +68,26 @@
   },
   "changelog_history": [
     {
-      "ver": "v11.2 FREE",
+      "ver": "v11.4 FREE",
       "tag": "Terbaru",
+      "items": [
+        "Pilihan Redeem Code 3 Hari (G3), 7 Hari (G7), & 14 Hari (G14) di website dengan syarat wajib lihat & klik iklan",
+        "Anti-Cracker v2.0: CSPRNG Server-Side Supabase (anti-keygen), Anti-Hook memori, Anti-Debugger, & Anti-Rollback Jam HP",
+        "Mode Admin Permanen bebas popup iklan (HWID-locked) + Kode Spesial 7 Hari (1x per HWID, iklan tetap muncul)"
+      ]
+    },
+    {
+      "ver": "v11.3 FREE",
+      "tag": "Click-Gate",
+      "items": [
+        "Wajib klik tombol '1. Buka Link' di dalam game (Click-Gate aman) & otomatis meneruskan HWID ke website",
+        "Sistem Anti-Share Kode Unik Per-HWID (GM-XXXX-XXXX) berbasis SHA-256 — kode HP lain otomatis ditolak",
+        "Website siap 5 slot banner Adsterra (320x50, 300x250, Native Banner), Social Bar, Smartlink rotator, & Popup pasca-loading"
+      ]
+    },
+    {
+      "ver": "v11.2 FREE",
+      "tag": "Admin HWID",
       "items": [
         "Admin Code Permanen bebas iklan terkunci HWID perangkat (SHA-256 + XOR)",
         "Masking password otomatis (👁/🙈) & tombol 1-klik salin ID Perangkat di dialog Redeem",
@@ -139,5 +155,85 @@
         "Implementasi awal Auto-Farm stasioner, Auto-Heal dasar, & penyesuaian PvE aman"
       ]
     }
-  ]
+  ],
+  "web_ads": {
+    "enabled": true,
+    "provider": "adsterra_monetag",
+    "watch_seconds": 15,
+    "display_slot_count": 4,
+    "popup_after_redeem": true,
+    "popup_close_delay_sec": 3,
+    "direct_link": "https://uplcm.com/4/12522266",
+    "smartlinks": [
+      "https://uplcm.com/4/12522266"
+    ],
+    "direct_link_banners": true,
+    "global_scripts": [
+      {
+        "src": "",
+        "zone": ""
+      }
+    ],
+    "adsterra_native": {
+      "script_url": "",
+      "container_id": ""
+    },
+    "banners": {
+      "top": {
+        "key": "",
+        "host": "www.highperformanceformat.com",
+        "width": 320,
+        "height": 50
+      },
+      "gate": {
+        "key": "",
+        "host": "www.highperformanceformat.com",
+        "width": 300,
+        "height": 250
+      },
+      "mid": {
+        "key": "",
+        "host": "www.highperformanceformat.com",
+        "width": 300,
+        "height": 250
+      },
+      "bottom": {
+        "key": "",
+        "host": "www.highperformanceformat.com",
+        "width": 320,
+        "height": 50
+      },
+      "popup": {
+        "key": "",
+        "host": "www.highperformanceformat.com",
+        "width": 300,
+        "height": 250
+      }
+    }
+  },
+  "web_redeem": {
+    "supabase_url": "",
+    "supabase_anon_key": "",
+    "require_click_to_reveal": true,
+    "tiers": [
+      {
+        "days": 3,
+        "wait_sec": 15,
+        "req_clicks": 1,
+        "badge": "CEPAT"
+      },
+      {
+        "days": 7,
+        "wait_sec": 20,
+        "req_clicks": 2,
+        "badge": "POPULER"
+      },
+      {
+        "days": 14,
+        "wait_sec": 30,
+        "req_clicks": 3,
+        "badge": "TERLAMA"
+      }
+    ]
+  }
 }
