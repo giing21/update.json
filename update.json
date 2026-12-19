@@ -228,8 +228,8 @@
     }
   },
   "web_redeem": {
-    "supabase_url": "",
-    "supabase_anon_key": "",
+    "supabase_url": "https://ofghwhcypxuhsazzenic.supabase.co",
+    "supabase_anon_key": "sb_publishable_F7GDpAvk1qCri4Os6Rh1mQ_nx2S8m04",
     "require_click_to_reveal": true,
     "tiers": [
       {
