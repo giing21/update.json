@@ -35,6 +35,16 @@
     "floating_auto_close_sec": 10,
     "items": [
       {
+        "id": "adsterra_smartlink_sponsor",
+        "badge": "SPONSOR RESMI",
+        "title": "Dukung PVTK GiiNG Mod 100% Gratis — Cek Promo Sponsor",
+        "desc": "Ketuk untuk membuka penawaran sponsor resmi hari ini di browser. Dukung update mod rutin & server tetap aktif!",
+        "price_tag": "Promo Sponsor • Gratis",
+        "cta": "Buka Penawaran Sponsor",
+        "image_url": "",
+        "target_url": "https://ardance.org/4/8be3c5a40f20701da659e6fab89151a0"
+      },
+      {
         "id": "neiku_z3_cooler",
         "badge": "SHOPEE XTRA",
         "title": "Pendingin Ponsel NEIKU Z3 — 3 Level AI & LED RGB",
@@ -163,49 +173,55 @@
     "display_slot_count": 4,
     "popup_after_redeem": true,
     "popup_close_delay_sec": 3,
-    "direct_link": "https://uplcm.com/4/12522266",
+    "direct_link": "https://ardance.org/4/8be3c5a40f20701da659e6fab89151a0",
     "smartlinks": [
+      "https://ardance.org/4/8be3c5a40f20701da659e6fab89151a0",
       "https://uplcm.com/4/12522266"
     ],
     "direct_link_banners": true,
     "global_scripts": [
       {
-        "src": "",
+        "src": "https://bellnewyork.org/14/52fcd6a2ad2efe200dd7862c9cbb5754",
         "zone": ""
       }
     ],
     "adsterra_native": {
-      "script_url": "",
-      "container_id": ""
+      "script_url": "https://bellnewyork.org/21/86f8a0ab30726eb58cdfc320fe550e49",
+      "container_id": "container-86f8a0ab30726eb58cdfc320fe550e49"
     },
     "banners": {
       "top": {
-        "key": "",
-        "host": "www.highperformanceformat.com",
+        "key": "d3e1affa9cead6008be79f5b9d288a43",
+        "script_url": "https://bellnewyork.org/22/d3e1affa9cead6008be79f5b9d288a43",
+        "host": "bellnewyork.org",
         "width": 320,
         "height": 50
       },
       "gate": {
         "key": "",
-        "host": "www.highperformanceformat.com",
+        "script_url": "",
+        "host": "bellnewyork.org",
         "width": 300,
         "height": 250
       },
       "mid": {
         "key": "",
-        "host": "www.highperformanceformat.com",
+        "script_url": "",
+        "host": "bellnewyork.org",
         "width": 300,
         "height": 250
       },
       "bottom": {
-        "key": "",
-        "host": "www.highperformanceformat.com",
+        "key": "d3e1affa9cead6008be79f5b9d288a43",
+        "script_url": "https://bellnewyork.org/22/d3e1affa9cead6008be79f5b9d288a43",
+        "host": "bellnewyork.org",
         "width": 320,
         "height": 50
       },
       "popup": {
         "key": "",
-        "host": "www.highperformanceformat.com",
+        "script_url": "",
+        "host": "bellnewyork.org",
         "width": 300,
         "height": 250
       }
