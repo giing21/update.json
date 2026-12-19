@@ -8,7 +8,7 @@
     download_url: "https://giing.mobie.in/PVTK-MOD",
     changelog_history: [{"ver": "v11.4 FREE", "tag": "Terbaru", "items": ["Pilihan Redeem Code 3 Hari (G3), 7 Hari (G7), & 14 Hari (G14) di website dengan syarat wajib lihat & klik iklan", "Anti-Cracker v2.0: CSPRNG Server-Side Supabase (anti-keygen), Anti-Hook memori, Anti-Debugger, & Anti-Rollback Jam HP", "Mode Admin Permanen bebas popup iklan (HWID-locked) + Kode Spesial 7 Hari (1x per HWID, iklan tetap muncul)"]}, {"ver": "v11.3 FREE", "tag": "Click-Gate", "items": ["Wajib klik tombol '1. Buka Link' di dalam game (Click-Gate aman) & otomatis meneruskan HWID ke website", "Sistem Anti-Share Kode Unik Per-HWID (GM-XXXX-XXXX) berbasis SHA-256 — kode HP lain otomatis ditolak", "Website siap 5 slot banner Adsterra (320x50, 300x250, Native Banner), Social Bar, Smartlink rotator, & Popup pasca-loading"]}, {"ver": "v11.2 FREE", "tag": "Admin HWID", "items": ["Admin Code Permanen bebas iklan terkunci HWID perangkat (SHA-256 + XOR)", "Masking password otomatis (👁/🙈) & tombol 1-klik salin ID Perangkat di dialog Redeem", "Sinkronisasi live halaman web giing.mobie.in/PVTK-MOD & audit forensik v13.4"]}, {"ver": "v11.0 FREE", "tag": "Dual-Lang", "items": ["Semua fitur resmi 100% GRATIS lewat Free Redeem Code online (update.json)", "Tersedia 2 versi in-game: Bahasa Indonesia (15.974 baris terkurasi) & English + Clone (.e2)", "3 bahasa menu mod (INDO / ENG / VIET), 130 Audio HD, & iklan Shopee non-blocking ramah AFK"]}, {"ver": "v10.20", "tag": "Master Fix", "items": ["Pelindung transisi map WorldStateGate & 1-Gate Heal anti boros potion", "Auto-Escape v2.1 di Game Thread (kabur instan dari Boss kuat tanpa mati)", "Normalisasi aksen Vietnam (G.foldVietnamese), anti nyasar Home City, & watchdog Receive Data"]}, {"ver": "v10.0 – v10.18", "tag": "15 AI + HD-2D", "items": ["15 Karyawan AI + SQLite Brain dengan rute BFS lintas map otomatis", "Mode visual OpenGL ES HD-2D / HD-2.5D anti-blur & AfkWatchdogModule 60 FPS", "Sistem proteksi integritas sertifikat anti-repack (ProIntegrityGuard)"]}, {"ver": "v8.0 – v9.0", "tag": "Headless", "items": ["Headless Battle Engine (0x30d6) & SoftSync untuk farming instan tanpa lag animasi", "QuestPopupHandler otomatis konfirmasi dialog, terima, dan setor misi", "Otomatisasi kompilasi & audit smali langsung lewat GitHub Actions"]}, {"ver": "v7.0 – v7.5 Clean", "tag": "Arsitektur DEX", "items": ["Pemisahan total modul mod ke classes2.dex bersih & UI melayang GiiNG Mod", "Nearest Auto-Farm, RNG Seed Finder, Auto-Sell, Auto-Claim, Pet Auto-Heal, & Auto-Repair", "Quick Mission Auto-Path, Background AFK, & 6 tingkat Speed Booster 60 FPS"]}, {"ver": "v6.0", "tag": "Bundel", "items": ["Penggabungan seluruh modul stabil ke dalam 1 APK terpadu anti force close", "Auto-target musuh otomatis, optimasi PvE aman, & penghematan skill"]}, {"ver": "v1.0 – v5.0", "tag": "Fondasi", "items": ["Rilis awal PVTK GiiNG Mod dengan menu melayang (Floating Menu) toggleable", "Implementasi awal Auto-Farm stasioner, Auto-Heal dasar, & penyesuaian PvE aman"]}],
     web_ads: {"enabled": true, "provider": "adsterra_monetag", "watch_seconds": 15, "display_slot_count": 4, "popup_after_redeem": true, "popup_close_delay_sec": 3, "direct_link": "https://ardance.org/4/8be3c5a40f20701da659e6fab89151a0", "smartlinks": ["https://ardance.org/4/8be3c5a40f20701da659e6fab89151a0", "https://uplcm.com/4/12522266"], "direct_link_banners": true, "global_scripts": [{"src": "https://bellnewyork.org/14/52fcd6a2ad2efe200dd7862c9cbb5754", "zone": ""}], "adsterra_native": {"script_url": "https://bellnewyork.org/21/86f8a0ab30726eb58cdfc320fe550e49", "container_id": "container-86f8a0ab30726eb58cdfc320fe550e49"}, "banners": {"top": {"key": "d3e1affa9cead6008be79f5b9d288a43", "script_url": "https://bellnewyork.org/22/d3e1affa9cead6008be79f5b9d288a43", "host": "bellnewyork.org", "width": 320, "height": 50}, "gate": {"key": "256bc9c736722b2caacc9e281d940a74", "script_url": "https://bellnewyork.org/22/256bc9c736722b2caacc9e281d940a74", "host": "bellnewyork.org", "width": 300, "height": 250}, "mid": {"key": "", "script_url": "", "host": "bellnewyork.org", "width": 300, "height": 250}, "bottom": {"key": "d3e1affa9cead6008be79f5b9d288a43", "script_url": "https://bellnewyork.org/22/d3e1affa9cead6008be79f5b9d288a43", "host": "bellnewyork.org", "width": 320, "height": 50}, "popup": {"key": "256bc9c736722b2caacc9e281d940a74", "script_url": "https://bellnewyork.org/22/256bc9c736722b2caacc9e281d940a74", "host": "bellnewyork.org", "width": 300, "height": 250}}},
-    web_redeem: {"supabase_url": "", "supabase_anon_key": "", "require_click_to_reveal": true, "tiers": [{"days": 3, "wait_sec": 15, "req_clicks": 1, "badge": "CEPAT"}, {"days": 7, "wait_sec": 20, "req_clicks": 2, "badge": "POPULER"}, {"days": 14, "wait_sec": 30, "req_clicks": 3, "badge": "TERLAMA"}]},
+    web_redeem: {"supabase_url": "https://ofghwhcypxuhsazzenic.supabase.co", "supabase_anon_key": "sb_publishable_F7GDpAvk1qCri4Os6Rh1mQ_nx2S8m04", "require_click_to_reveal": true, "tiers": [{"days": 3, "wait_sec": 15, "req_clicks": 1, "badge": "CEPAT"}, {"days": 7, "wait_sec": 20, "req_clicks": 2, "badge": "POPULER"}, {"days": 14, "wait_sec": 30, "req_clicks": 3, "badge": "TERLAMA"}]},
     downloads: {
       id_apk: "https://github.com/giing21/update.json/releases/latest/download/PVTK_Mod_ID_Universal.apk",
       en_apk: "https://github.com/giing21/update.json/releases/latest/download/PVTK_Mod_EN_Universal.apk",
@@ -462,16 +462,20 @@
   }
   function callSupaRpc(fnName, bodyObj, onDone){
     var wr = getWebRedeem();
-    var base = safeUrl(wr.supabase_url || "", "").replace(/\/+$/, "");
+    var base = safeUrl(wr.supabase_url || "", "").replace(/\/+$/, "").replace(/\/rest\/v1$/i, "");
     var key = String(wr.supabase_anon_key || "").trim();
+    var hdrs = {
+      "apikey": key,
+      "Content-Type": "application/json",
+      "Accept": "application/json"
+    };
+    // Kunci sb_publishable_* bukan JWT -> hanya tambahkan Authorization Bearer untuk kunci JWT legacy (eyJ...)
+    if(key.indexOf("eyJ") === 0 && key.split(".").length === 3){
+      hdrs["Authorization"] = "Bearer " + key;
+    }
     fetch(base + "/rest/v1/rpc/" + fnName, {
       method: "POST",
-      headers: {
-        "apikey": key,
-        "Authorization": "Bearer " + key,
-        "Content-Type": "application/json",
-        "Accept": "application/json"
-      },
+      headers: hdrs,
       body: JSON.stringify(bodyObj || {})
     }).then(function(r){
       if(!r.ok) throw new Error("HTTP " + r.status);
